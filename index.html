@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Smart Timetable Generator</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  
+  <!-- Navigation Bar -->
+  <nav>
+    <ul>
+      <li><a href="#">Home</a></li>
+      <li><a href="#">Add Faculty</a></li>
+      <li><a href="#">Generate Timetable</a></li>
+      <li><a href="#">About</a></li>
+    </ul>
+  </nav>
+
+  <!-- Heading -->
+  <div class="container">
+    <h1>📅 Smart Timetable Generator</h1>
+
+    <!-- Form -->
+    <form id="facultyForm">
+      <input type="text" id="facultyName" placeholder="Enter Faculty Name" required>
+      <label>Select Available Days:</label><br>
+      <input type="checkbox" value="Mon"> Mon
+      <input type="checkbox" value="Tue"> Tue
+      <input type="checkbox" value="Wed"> Wed
+      <input type="checkbox" value="Thu"> Thu
+      <input type="checkbox" value="Fri"> Fri
+      <br><br>
+      <button type="submit">Add Faculty</button>
+    </form>
+
+    <!-- Display Timetable -->
+    <h2>Generated Timetable</h2>
+    <div id="timetable"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
